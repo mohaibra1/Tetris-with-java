@@ -1,0 +1,10 @@
+type: edu
+files:
+  - name: src/tetris/Main.java
+    visible: true
+    learner_created: false
+  - name: test/TetrisTest.java
+    learner_created: false
+feedback_link: https://hyperskill.org/projects/339/stages/1998/implement#comment
+status: Unchecked
+record: -1
