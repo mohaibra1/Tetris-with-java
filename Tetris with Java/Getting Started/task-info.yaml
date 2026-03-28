@@ -5,12 +5,6 @@ files:
     learner_created: false
   - name: test/TetrisTest.java
     learner_created: false
-  - name: src/tetris/Grid.java
-    visible: true
-    learner_created: true
 feedback_link: https://hyperskill.org/projects/339/stages/1996/implement#comment
 status: Solved
-feedback:
-  message: Congratulations!
-  time: "Thu, 26 Mar 2026 12:14:47 UTC"
 record: -1

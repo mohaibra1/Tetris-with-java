@@ -6,8 +6,7 @@ summary: "<p>Tetris is one of the best-selling video game franchises of all time
   \ space on the screen. Fill horizontal rows with the blocks to continue the gameplay.\
   \ The game is over when there is no free space on the screen.<strong> </strong>In\
   \ this project, you will practice concepts frequently tested in technical interviews\
-  \ at top tech companies.</p><br/><br/>Learn more at <a href=\"https://hyperskill.org/projects/339?utm_source=ide&utm_medium=ide&utm_campaign=ide&utm_content=project-card\"\
-  >https://hyperskill.org/projects/339</a>"
+  \ at top tech companies.</p>"
 programming_language: Java
 programming_language_version: 11
 content:

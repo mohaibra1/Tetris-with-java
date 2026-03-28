@@ -2,7 +2,7 @@ package tetris;
 
 public class Main {
     public static void main(String[] args) {
-        Grid grid = new Grid();
-        grid.addBlock();
+        Game game = new Game();
+        game.startGame();
     }
 }

@@ -7,7 +7,7 @@
     <content url="file://$MODULE_DIR$/../../../../Tetris with Java/task/test">
       <sourceFolder url="file://$MODULE_DIR$/../../../../Tetris with Java/task/test" isTestSource="true" />
     </content>
-    <orderEntry type="jdk" jdkName="jbr-21" jdkType="JavaSDK" />
+    <orderEntry type="inheritedJdk" />
     <orderEntry type="sourceFolder" forTests="false" />
     <orderEntry type="module" module-name="Tetris_with_Java.Tetris_with_Java-task.main" />
     <orderEntry type="module" module-name="Tetris_with_Java.util.main" />

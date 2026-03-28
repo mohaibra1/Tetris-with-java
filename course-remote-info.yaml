@@ -3,14 +3,14 @@ hyperskill_project:
   ide_files: https://hyperskill.org/api/projects/339/additional-files/additional_files.json
   is_template_based: false
   use_ide: true
-update_date: "Thu, 01 Jan 1970 00:00:00 UTC"
+update_date: "Sat, 28 Mar 2026 13:11:59 UTC"
 stages:
   - id: 1996
     step: 27766
     is_completed: true
   - id: 1997
     step: 27767
-    is_completed: false
+    is_completed: true
   - id: 1998
     step: 27768
     is_completed: false
